@@ -1,0 +1,11 @@
+{
+  "name": "Wan2GP - Masked Inpaint",
+  "author": "saintorphan",
+  "version": "1.0.0",
+  "type": [
+    "extension"
+  ],
+  "wan2gp_version": "18.0",
+  "description": "Masked Denoising as an Inpainting Method for every image model that can inpaint (e.g. Krea 2), with Denoising Strength; a feathered auto-composite that keeps the unmasked area's original pixels; undo/redo for the mask.",
+  "url": "https://github.com/saintorphan/Wan2GP-Masked-Inpaint"
+}
